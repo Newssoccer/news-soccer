@@ -1,15 +1,19 @@
-[
+{
 
-  {
+  "Noticias": [
 
-    "titulo": "Brasil se prepara para os próximos desafios",
+    {
 
-    "resumo": "Acompanhe as principais notícias do futebol brasileiro.",
+      "titulo": "Brasil se prepara para os próximos desafios",
 
-    "categoria": "Brasileirão",
+      "resumo": "Acompanhe as principais notícias do futebol brasileiro.",
 
-    "link": "https://www.google.com"
+      "categoria": "Brasileirão",
 
-  }
+      "link": "https://www.google.com"
 
-]
+    }
+
+  ]
+
+}
